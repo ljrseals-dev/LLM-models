@@ -178,6 +178,7 @@ See also:
 - [`docs/MANIFEST.md`](docs/MANIFEST.md) — model manifest specification  
 - [`docs/ROADMAP.md`](docs/ROADMAP.md) — milestone tracking  
 - [`docs/INTEGRATION.md`](docs/INTEGRATION.md) — StackAlign contract notes  
+- [`docs/BACKEND-TUNDRA.md`](docs/BACKEND-TUNDRA.md) — Tundra Ampere inference backend integration (external dependency; adapter not implemented)  
 - [`schemas/model-manifest.schema.json`](schemas/model-manifest.schema.json)  
 
 ---
